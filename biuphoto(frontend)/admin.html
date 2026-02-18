@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Photo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6">
+
+<div class="max-w-xl mx-auto bg-white p-4 rounded shadow">
+  <div class="flex justify-between mb-4">
+    <h2 class="font-bold text-lg">Photo Manager</h2>
+    <button onclick="logout()" class="text-red-500">Logout</button>
+  </div>
+
+  <form id="photoForm" class="space-y-2">
+    <input type="hidden" id="photoId">
+
+    <input id="title" placeholder="Title"
+      class="w-full border p-2 rounded">
+
+    <textarea id="description" placeholder="Description"
+      class="w-full border p-2 rounded"></textarea>
+
+    <select id="category" class="w-full border p-2 rounded">
+      <option value="">Category</option>
+      <option value="nature">Nature</option>
+      <option value="event">Event</option>
+      <option value="product">Product</option>
+    </select>
+
+    <label class="flex gap-2 text-sm">
+      <input type="checkbox" id="isPublished"> Published
+    </label>
+
+    <input id="image" type="file">
+
+    <button class="bg-blue-500 text-white px-4 py-2 rounded">
+      Save
+    </button>
+  </form>
+</div>
+
+<div id="gallery"
+  class="max-w-6xl mx-auto mt-6 grid grid-cols-2 md:grid-cols-4 gap-4">
+</div>
+
+<script src="photo.js"></script>
+</body>
+</html>
